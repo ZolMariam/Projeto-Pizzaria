@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizza do Dia</title>
+    <style>
+        /* Colores */
+        :root {
+            --naranja-tostado: #e07b39;
+            --amarillo-queso: #f6d55c;
+            --marron-orilla: #8b5e3c;
+            --fondo-claro: #fff8f0;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #fff8f0, #fde3b3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+            margin: 0;
+        }
+
+        /* Título */
+        h1 {
+            color: var(--naranja-tostado);
+            font-size: 60px;
+            margin-bottom: 40px;
+            align-self: flex-start;
+            position: relative;
+            animation: bounce 1s ease;
+        }
+
+        @keyframes bounce {
+            0% { transform: scale(0.8); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Pizza circular */
+        .pizza-circle {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle at center, var(--amarillo-queso) 60%, var(--marron-orilla) 100%);
+            border: 10px solid var(--marron-orilla);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            margin-bottom: 40px;
+            transition: transform 0.3s ease;
+        }
+
+        .pizza-circle:hover {
+            transform: scale(1.05);
+        }
+
+        .pizza-circle h2 {
+            margin: 0;
+            color: var(--naranja-tostado);
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .pizza-circle p {
+            margin: 10px 0 0 0;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        /* Tabla de detalles */
+        .pizza-table {
+            width: 100%;
+            max-width: 600px;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        .pizza-table th, .pizza-table td {
+            border: 2px solid var(--marron-orilla);
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        .pizza-table th {
+            background-color: var(--naranja-tostado);
+            color: white;
+            font-size: 18px;
+        }
+
+        .pizza-table td {
+            background-color: #fff3e0;
+            transition: background 0.3s ease;
+        }
+
+        .pizza-table td:hover {
+            background-color: var(--amarillo-queso);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>🍕 Pizza do Dia</h1>
+
+    <!-- Pizza circular con detalles -->
+    <div class="pizza-circle">
+        <h2>Calabresa com Catupiry</h2>
+        <p>Tamanho: Grande</p>
+        <p>Preço: R$ 45,00</p>
+    </div>
+
+    <!-- Tabla de detalles -->
+    <table class="pizza-table">
+        <tr>
+            <th>Nome</th>
+            <th>Ingredientes</th>
+            <th>Tamanho</th>
+            <th>Preço</th>
+        </tr>
+        <tr>
+            <td>Calabresa</td>
+            <td>Calabresa, Catupiry, Molho de Tomate</td>
+            <td>Grande</td>
+            <td>R$ 45,00</td>
+        </tr>
+    </table>
+</body>
+</html>
